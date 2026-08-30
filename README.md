@@ -270,9 +270,9 @@ MIT — free to use, modify, and learn from.
 **[Your Name]** — AI / Backend Engineer
 Building autonomous multi-agent systems with LangGraph, Groq & FastAPI.
 
-- 💼 LinkedIn: [your-linkedin-url]
-- 🐙 GitHub: [your-github-url]
-- ✉️ Email: [your-email]
+- 💼 LinkedIn: https://www.linkedin.com/in/ermias-sene-68745a92/
+- 🐙 GitHub: https://github.com/ErmiasSene
+- ✉️ Email: hanaermias@gmail.com
 
 ---
 
