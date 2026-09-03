@@ -267,7 +267,7 @@ MIT — free to use, modify, and learn from.
 
 ## 👤 Author
 
-**[Your Name]** — AI / Backend Engineer
+**Ermias Sene** — AI / Backend Engineer
 Building autonomous multi-agent systems with LangGraph, Groq & FastAPI.
 
 - 💼 LinkedIn: https://www.linkedin.com/in/ermias-sene-68745a92/
